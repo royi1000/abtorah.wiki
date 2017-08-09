@@ -16,6 +16,6 @@ with means the level 0 is chapter and level 1 is Verse
 in our example we can see that key “1" has key 48 `"commentary"= {"1" : {"48": 1} }` as one of his values
 48 - is json id and 0 is commentary type (you can ignore it)
 you can translate the commentary (for showing in the text) using “hebrew_index” for hebrew name and “books_index” for english names
-4. in the menu you should show specific commentary switch only if it’s exist for this chapter, for example if all lists in he and en are empty it shouldn’t be visible
-5. please note the the json data might be list, or list of lists or list of list of list,
+* in the menu you should show specific commentary switch only if it’s exist for this chapter, for example if all lists in he and en are empty it shouldn’t be visible
+* please note the the json data might be list, or list of lists or list of list of list,
 in the near future I’ll give the info when specific paragraph should be numbered (like Bible verses for example) and when not (for example regular book when every item in list represent line)
