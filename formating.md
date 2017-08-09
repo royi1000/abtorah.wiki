@@ -1,10 +1,10 @@
 * in toc.xml Gensis i=“<json id> ” level - number of hirerchy,
-* if level is 0 open the file and show it (no chapters) file format = <i>.<he|en>.json
+* if level is 0 open the file and show it (no chapters) file format = `<i>.<he|en>.json`
 * if level is 1 (like our example) chaps indicate chapter *max* length
 there might be *different en and he chapter length* and the code should handle it 
-file format : <i>.<chapter>.<he|en>.json
+file format : `<i>.<chapter>.<he|en>.json`
 * if level = 2 then 2 levels, chaps will indicate only the first one the other level might have different length for each Volume
-file format : <i>.<volume>.<chapter>.<he|en>.json
+file format : `<i>.<volume>.<chapter>.<he|en>.json`
 * currently chapters and volumes are shown as number (or Hebrew gimatry) in TOC,
 in main.json the key "book_section_type" indicate the "chapter name of each level" id
 for example Genesis has the id of 1 (i="1" in toc.xml), in "book_section_type" key 1  point to 0 ("1": 0),
