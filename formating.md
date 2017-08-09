@@ -1,3 +1,4 @@
+`<node n="בראשית" en="Genesis" i="1" chaps="50" lang="both" level="1"/>`
 * in toc.xml Gensis i=“<json id> ” level - number of hirerchy,
 * if level is 0 open the file and show it (no chapters) file format = `<i>.<he|en>.json`
 * if level is 1 (like our example) chaps indicate chapter *max* length
