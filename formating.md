@@ -8,7 +8,7 @@ file format : <i>.<volume>.<chapter>.<he|en>.json
 * currently chapters and volumes are shown as number (or Hebrew gimatry) in TOC,
 in main.json the key "book_section_type" indicate the "chapter name of each level" id
 for example Genesis has the id of 1 (i="1" in toc.xml), in "book_section_type" key 1  point to 0 ("1": 0),
-the item in index 0 under key "section_types" is [["Chapter", "Verse"], ["\u05e4\u05e8\u05e7", "\u05e4\u05e1\u05d5\u05e7"]]
+the item in index 0 under key "section_types" is \[["Chapter", "Verse"], ["\u05e4\u05e8\u05e7", "\u05e4\u05e1\u05d5\u05e7"]]
 with means the level 0 is chapter and level 1 is Verse
 
 * in main.json there is more needed data:
